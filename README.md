@@ -1,16 +1,17 @@
-## Hi there 👋
+# Youssef Ahmed Hamed AbdelTawwab
 
-<!--
-**youseefahmed794/youseefahmed794** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechatronics Engineer | Robotics Software, Autonomous Systems & Embodied AI**
 
-Here are some ideas to get you started:
+I build robotics projects in ROS 2, C++ and Python. My work focuses on how mobile robots estimate their motion, follow trajectories and navigate, alongside simulation projects in robotic manipulation and robot learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/yousef-ahmed-609517320/)
+
+## Featured projects
+
+- **[AMR trajectory tracking, sensor fusion & telemetry](https://github.com/youseefahmed794/ros2-amr-tracking-fusion-telemetry)** — Differential-drive robot simulation with nonlinear trajectory tracking, wheel/IMU estimation and live telemetry. The repository documents 3,000 stateful C++/Python controller comparisons.
+- **[LiDAR SLAM & navigation](https://github.com/youseefahmed794/ros2-amr-slam-navigation)** — A Gazebo warehouse simulation with SLAM Toolbox for mapping and Nav2 for waypoint navigation.
+- **[Robotic manipulation & grasping](https://github.com/youseefahmed794/ros2-manipulation-grasping)** — A simulated 6-DOF arm project covering inverse kinematics, trajectory generation, 3D perception and pick-and-place.
+- **[Quadruped reinforcement learning](https://github.com/youseefahmed794/sim2real-robot-rl)** — A simulation study of PPO and domain randomization for quadruped locomotion in MuJoCo.
+- **[Vehicle detection demo](https://github.com/youseefahmed794/vehicle-plate-monitor)** — A local CPU demo for detecting vehicles and plate bounding boxes in images and video.
+
+**Open to** early-career robotics software, autonomy and research engineering opportunities.
