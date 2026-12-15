@@ -6,6 +6,12 @@ I build robotics projects in ROS 2, C++ and Python. My work focuses on how mobil
 
 [Portfolio](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/yousef-ahmed-609517320/)
 
+## Start here: AMR trajectory tracking in Gazebo
+
+[Watch the 97-second demo](https://github.com/youseefahmed794/ros2-amr-tracking-fusion-telemetry/releases/tag/demo-gazebo-tracking-2026-12) · [Reproduce the run from the tagged source](https://github.com/youseefahmed794/ros2-amr-tracking-fusion-telemetry/tree/demo-gazebo-tracking-2026-12#gazebo-and-remaining-work)
+
+See a differential-drive robot follow a figure-eight in Gazebo Harmonic, with RViz and live telemetry side by side. The recorded ROS 2 Jazzy run had **7.5 cm tracking RMSE**. This is simulation, not hardware validation.
+
 ## Featured projects
 
 - **[AMR trajectory tracking, sensor fusion & telemetry](https://github.com/youseefahmed794/ros2-amr-tracking-fusion-telemetry)** — Differential-drive robot simulation with nonlinear trajectory tracking, wheel/IMU estimation and live telemetry. The repository documents 3,000 stateful C++/Python controller comparisons.
