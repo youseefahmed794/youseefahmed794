@@ -4,7 +4,7 @@
 
 I build and evaluate robotics software using ROS 2, C++17 and Python, focusing on mobile-robot state estimation, trajectory tracking, navigation, simulation, perception and repeatable testing. My research interests include robust autonomy under wheel slip, contact uncertainty, embedded AI and embodied AI.
 
-[Research portfolio](https://youseefrobotics.youseefahmed794.workers.dev/) · [Hire me / project case studies](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/youseef-ahmed-609517320/)
+[Research portfolio](https://youseefrobotics.youseefahmed794.workers.dev/) · [Hire me / project case studies](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/yousef-ahmed-609517320/)
 
 ## Start here: Autonomous mobile robot in Gazebo
 
