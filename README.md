@@ -4,7 +4,7 @@
 
 I build and evaluate robotics software using ROS 2, C++17 and Python, focusing on mobile-robot state estimation, trajectory tracking, navigation, simulation, perception and repeatable testing. My research interests include robust autonomy under wheel slip, contact uncertainty, embedded AI and embodied AI.
 
-[Research portfolio](https://youseefrobotics.youseefahmed794.workers.dev/) · [Hire me / project case studies](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/yousef-ahmed-609517320/)
+[Research portfolio](https://youseefrobotics.youseefahmed794.workers.dev/) · [Hire me / project case studies](https://youseefrobotics.youseefahmed794.workers.dev/hire/) · [LinkedIn](https://www.linkedin.com/in/youseef-ahmed-609517320/)
 
 ## Start here: Autonomous mobile robot in Gazebo
 
@@ -22,6 +22,10 @@ A differential-drive robot follows a figure-eight in Gazebo Harmonic, with RViz 
 - **[Vehicle and plate detection](https://github.com/youseefahmed794/vehicle-plate-monitor)** — CPU image/video bounding-box detection with user-supplied weights, annotated media and structured JSON outputs.
 
 The robotics results listed here are simulated. Project technical reports and reproducible experiments are not peer-reviewed publications or production/hardware validation.
+
+## Research preprint
+
+- **[When is open-loop probing enough? A matched-budget study of planar pushing under friction and mass shifts](https://doi.org/10.21203/rs.3.rs-12240849/v1)** — Research Square, posted 29 December 2026. Simulation-only preprint; not peer reviewed or hardware validated.
 
 ## Available for work
 
