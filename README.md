@@ -23,6 +23,13 @@ A differential-drive robot follows a figure-eight in Gazebo Harmonic, with RViz 
 
 The robotics results listed here are simulated. Project technical reports and reproducible experiments are not peer-reviewed publications or production/hardware validation.
 
+## Additional public projects and review-only evidence
+
+- **[Quantum Warehouse](https://github.com/youseefahmed794/quantum-warehouse)** — exploratory two-robot task allocation: exact enumeration, greedy assignment and CPU statevector QAOA across five six-job scenarios. The benchmark has no demonstrated practical or timing advantage on a QPU and is not a robot deployment. [Draft integration PR #4](https://github.com/youseefahmed794/quantum-warehouse/pull/4) passed [15 tests and the CPU simulation checks in CI](https://github.com/youseefahmed794/quantum-warehouse/actions/runs/52969356491).
+- **[ROS 2 motion decision logger](https://github.com/youseefahmed794/robotics-practice)** — a small log-only distance subscriber, not motor control. [Stacked draft PR #2](https://github.com/youseefahmed794/robotics-practice/pull/2) passed [9 offline tests and 7 synthetic ROS 2 Jazzy transport fixtures in CI](https://github.com/youseefahmed794/robotics-practice/actions/runs/52970009280), including invalid-input handling and bounded node cleanup.
+
+The linked CI runs verify **unmerged review branches**, not the current main branches, physical sensors, robot motion or hardware validation.
+
 ## Research preprint
 
 - **[When is open-loop probing enough? A matched-budget study of planar pushing under friction and mass shifts](https://doi.org/10.21203/rs.3.rs-12240849/v1)** — Research Square, posted 29 December 2026. Simulation-only preprint; not peer reviewed or hardware validated.
